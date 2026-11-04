@@ -8,28 +8,112 @@
     {
       "source": "/basel",
       "destination": "/basel.html"
+    },
+    {
+      "source": "/halys",
+      "destination": "/halys.html"
     }
   ],
   "redirects": [
-    { "source": "/", "destination": "/stats", "permanent": false },
-    { "source": "/index.html", "destination": "/stats", "permanent": false },
-    { "source": "/vienna", "destination": "/stats", "permanent": false },
-    { "source": "/vienna.html", "destination": "/stats", "permanent": false },
-    { "source": "/gameplans", "destination": "/stats", "permanent": false },
-    { "source": "/gameplans.html", "destination": "/stats", "permanent": false },
-    { "source": "/previews", "destination": "/stats", "permanent": false },
-    { "source": "/previews.html", "destination": "/stats", "permanent": false },
-    { "source": "/start", "destination": "/stats", "permanent": false },
-    { "source": "/start.html", "destination": "/stats", "permanent": false },
-    { "source": "/free", "destination": "/stats", "permanent": false },
-    { "source": "/plans", "destination": "/stats", "permanent": false },
-    { "source": "/login", "destination": "/stats", "permanent": false },
-    { "source": "/signup", "destination": "/stats", "permanent": false },
-    { "source": "/apply", "destination": "/stats", "permanent": false },
-    { "source": "/bets", "destination": "/stats", "permanent": false },
-    { "source": "/profile", "destination": "/stats", "permanent": false },
-    { "source": "/tools", "destination": "/stats", "permanent": false },
-    { "source": "/tournaments", "destination": "/stats", "permanent": false },
-    { "source": "/quiz", "destination": "/stats", "permanent": false }
+    {
+      "source": "/",
+      "destination": "/stats",
+      "permanent": false
+    },
+    {
+      "source": "/index.html",
+      "destination": "/stats",
+      "permanent": false
+    },
+    {
+      "source": "/vienna",
+      "destination": "/stats",
+      "permanent": false
+    },
+    {
+      "source": "/vienna.html",
+      "destination": "/stats",
+      "permanent": false
+    },
+    {
+      "source": "/gameplans",
+      "destination": "/stats",
+      "permanent": false
+    },
+    {
+      "source": "/gameplans.html",
+      "destination": "/stats",
+      "permanent": false
+    },
+    {
+      "source": "/previews",
+      "destination": "/stats",
+      "permanent": false
+    },
+    {
+      "source": "/previews.html",
+      "destination": "/stats",
+      "permanent": false
+    },
+    {
+      "source": "/start",
+      "destination": "/stats",
+      "permanent": false
+    },
+    {
+      "source": "/start.html",
+      "destination": "/stats",
+      "permanent": false
+    },
+    {
+      "source": "/free",
+      "destination": "/stats",
+      "permanent": false
+    },
+    {
+      "source": "/plans",
+      "destination": "/stats",
+      "permanent": false
+    },
+    {
+      "source": "/login",
+      "destination": "/stats",
+      "permanent": false
+    },
+    {
+      "source": "/signup",
+      "destination": "/stats",
+      "permanent": false
+    },
+    {
+      "source": "/apply",
+      "destination": "/stats",
+      "permanent": false
+    },
+    {
+      "source": "/bets",
+      "destination": "/stats",
+      "permanent": false
+    },
+    {
+      "source": "/profile",
+      "destination": "/stats",
+      "permanent": false
+    },
+    {
+      "source": "/tools",
+      "destination": "/stats",
+      "permanent": false
+    },
+    {
+      "source": "/tournaments",
+      "destination": "/stats",
+      "permanent": false
+    },
+    {
+      "source": "/quiz",
+      "destination": "/stats",
+      "permanent": false
+    }
   ]
 }
