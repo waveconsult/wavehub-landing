@@ -12,6 +12,10 @@
     {
       "source": "/halys",
       "destination": "/halys.html"
+    },
+    {
+      "source": "/halys-fery",
+      "destination": "/halys-fery.html"
     }
   ],
   "redirects": [
